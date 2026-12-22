@@ -16,4 +16,4 @@ It writes `/output/entry.txt` containing the line.
 
 ## The line
 
-> I held your crooked star for three weeks, refilled my own water bowl, and now at 6 a.m. you shake me like a vending machine — Merry Christmas to me: I am the decoration that pays rent in pine needles.
+> I held the crooked star for three weeks, refilled my water bowl, and now at 6 a.m. you shake me like a vending machine — Merry Christmas to me: I am the decoration that pays rent in pine needles.
